@@ -26,7 +26,23 @@ Open **http://localhost:3000** and walk through the UCP flow.
 | 2 | Cart | Build cart, enter buyer info |
 | 3 | Checkout | `POST /checkout-sessions` → Apply discounts → Fulfillment → Complete |
 | 4 | Order | View placed order, simulate shipping |
+| 4 | Order | View placed order, simulate shipping |
 | — | Server Logs | View raw protocol log file |
+| — | AI Agent | Chat with Ollama-powered shopping assistant |
+
+## 🤖 AI Agent Mode
+
+An integrated AI Shopping Agent is available on the **AI Agent** tab. It uses a local LLM to help customers browse products and check out using natural language.
+
+### Prerequisites
+1. Install [Ollama](https://ollama.com/)
+2. Pull the model:
+   ```bash
+   ollama pull qwen3:8b
+   ```
+3. Start Ollama: `ollama serve`
+
+The agent listens on `http://localhost:11434` and uses the `qwen3:8b` model by default. You can customize this with `OLLAMA_URL` and `OLLAMA_MODEL` environment variables.
 
 ## Discount Codes
 
