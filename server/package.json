@@ -1,0 +1,17 @@
+{
+  "name": "ucp-demo-server",
+  "version": "1.0.0",
+  "description": "UCP Protocol Demo - Merchant Server (Flower Shop)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "seed": "node src/seed.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "uuid": "^11.1.0"
+  }
+}
